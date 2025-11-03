@@ -1,0 +1,21 @@
+body{
+    margin:opx;
+    padding: 20px;
+    text-align: center;
+    }
+    h1{
+        font-size: 50px;
+    }
+    input{
+        width:75px;
+        height:60px;
+        font-size:25px;
+        border-radius: 30px;
+        margin: 3px;
+        background-color: cornsilk;
+        color:chocolate ;
+    }
+    .btn:hover{
+        background-color:crimson;
+
+    }
